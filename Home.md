@@ -1,8 +1,8 @@
 Welcome to the USFM Tools wiki!
 
-* [[Usage]]
-* [[Architecture]]
-* [[USFM Sources]]
+* [[Usage]] - Documentation for end users
+* [[Architecture]] - Architecture of the USFM Toolkit
+* [[USFM Sources]] - Various original USFM sources available publicly
 
 ## USFM Standard
 
