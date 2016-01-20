@@ -2,6 +2,7 @@ Welcome to the USFM Tools wiki!
 
 * [[Usage]]
 * [[Architecture]]
+* [[USFM Sources]]
 
 ## USFM Standard
 
