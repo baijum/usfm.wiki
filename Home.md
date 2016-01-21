@@ -18,4 +18,4 @@ Welcome to the USFM Tools wiki!
 * [usfm2osis](https://github.com/chrislit/usfm2osis)
 * [osis-converters](https://github.com/johnaustindev/osis-converters)
 * [haiola](https://github.com/kahunapule/haiola)
-* [USFM-Tools](https://github.com/openenglishbible/USFM-Tools)
+* [USFM-Tools](https://github.com/unfoldingWord-dev/USFM-Tools)
